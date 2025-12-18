@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<meta charset="UTF-8">
+<head>
+<title>Motivo.js v1.2 Demo</title>
+<style>
+body{
+background-color:blue;
+}
+h1{
+color:red;
+text-align:center;
+}
+button{
+background-color:blue;
+color:white;
+border-radius:19px;
+}
+</style>
+  
+<body>
+
+<h1>Motivo.js v1.2</h1>
+<h1>libreria motivazionale</h1>
+<button onclick="Motivo.mostra('msg')">
+<h1>Mostra messaggio</h1>
+</button>
+
+<p id="msg"></p>
+<p id="ora"></p>
+
+<script src="motivo.js"></script>
+<script>
+  Motivo.orologio("ora");
+</script>
+
+</body>
+</html>
